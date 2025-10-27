@@ -24,11 +24,11 @@ customtkinter.set_default_color_theme("blue")
 
 class App(customtkinter.CTk):
 
-    CURRENT_VERSION = 'v4.2.111024'
+    CURRENT_VERSION = 'v1.0.0'
     HEIGHT = 400
     WIDTH = 270
     VERSAO = requests.get(
-        '').text
+        'https://raw.githubusercontent.com/Guhnunes/Farm-mir4-auto/main/version.txt').text
     WINDOWS_VERSION = float('.'.join(platform.version().split('.')[:2]))
     
     def __init__(self):
@@ -211,15 +211,10 @@ class App(customtkinter.CTk):
 
         # mir4 windows instance
 
-        self.label_instancias = customtkinter.CTkLabel(self.nova_janela, text="Selecione as janelas: (0, 1 ou 2)")
-        self.label_instancias.pack(pady=(10, 5)) # Menos espaço embaixo
-        self.checkbox_frame = customtkinter.CTkFrame(self.nova_janela, fg_color="transparent")
-        self.checkbox_frame.pack(pady=5)
-        self.checkboxes_instancias = {}
-        for i in [0, 1, 2]:
-            checkbox = customtkinter.CTkCheckBox(self.checkbox_frame, text=f"Janela {i}")
-            checkbox.pack(side="left", padx=10) # Coloca um ao lado do outro
-            self.checkboxes_instancias[i] = checkbox
+        self.label_instancias = customtkinter.CTkLabel(self.nova_janela, text="Number of Window:")
+        self.label_instancias.pack(pady=10)
+        self.entry_instancias = customtkinter.CTkEntry(self.nova_janela, width=200)
+        self.entry_instancias.pack(pady=10)
 
 
         # delay to swap target 
