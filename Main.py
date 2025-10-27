@@ -316,7 +316,7 @@ class App(customtkinter.CTk):
         except: ...
         
     def download_bot(self):
-        webbrowser.open('')      
+        webbrowser.open('https://github.com/Guhnunes/Farm-mir4-auto')      
              
     def menu(self):
         if keyboard.is_pressed('insert'):
