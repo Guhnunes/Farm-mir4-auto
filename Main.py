@@ -139,7 +139,7 @@ class App(customtkinter.CTk):
             texto_minha_versao = customtkinter.CTkLabel(self,bg_color="#000001", text=f'Your Version: {App.CURRENT_VERSION}', text_color='#abd11f')
             texto_minha_versao.place(x=64, y=425)
             pywinstyles.set_opacity(texto_minha_versao, color="#000001")
-            download_button = customtkinter.CTkButton(self, text='Download Last Version', fg_color='green', command=self.download_bot)
+            download_button = customtkinter.CTkButton(self, text='Baixar versão', fg_color='green', command=self.download_bot)
             download_button.place(x=64, y=450)
             pywinstyles.set_opacity(download_button, color="#000001")
     
